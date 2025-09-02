@@ -1,0 +1,43 @@
+@use "../basics/variables.scss";
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: variables.$clr2;
+  color: variables.$clr4;
+  padding: 1rem 2rem;
+}
+
+.header-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.header-nav {
+  display: flex;
+}
+
+.header-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.header-link {
+  color: variables.$clr4;
+  text-decoration: none;
+  font-size: 1rem;
+  position: relative;
+
+  &.active {
+    color: variables.$clr5;
+    font-weight: bold;
+  }
+
+  &:hover {
+    color: variables.$clr5;
+  }
+}

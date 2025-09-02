@@ -1,0 +1,11 @@
+// basics
+@use "./basics/setup.scss";
+@use "./basics/variables.scss";
+
+// cmps
+@use "./cmps/navbar.scss";
+@use "./cmps/user-card.scss";
+
+
+// pages
+@use "./pages/home.scss";
