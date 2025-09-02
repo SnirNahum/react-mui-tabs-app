@@ -4,8 +4,10 @@
 
 // cmps
 @use "./cmps/navbar.scss";
-@use "./cmps/user-card.scss";
-
+@use "./cmps/card.scss";
 
 // pages
 @use "./pages/home.scss";
+
+// utils
+@use "./utils/input.scss";
